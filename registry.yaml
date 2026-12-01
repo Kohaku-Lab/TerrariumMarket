@@ -1,9 +1,25 @@
 schema_version: 1
-generated: '2026-11-26T09:30:35.630Z'
+generated: '2026-12-01T09:29:56.079Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
 packages:
+  - name: kt-agy
+    repo: https://github.com/Kohaku-Lab/kt-agy
+    description: Runs your own signed-in Google Antigravity CLI (agy) as a KohakuTerrarium creature, through agy's supported interfaces (ACP, MCP, hooks, custom agents). Provides no login of its own.
+    tags:
+      - plugins
+      - llm-backend
+      - external-creature
+      - antigravity
+    author: KohakuBlueleaf
+    license: Apache-2.0
+    framework: '>=2.2.5,<3.0.0'
+    versions:
+      - tag: v0.1.0
+        commit: c8bb2d91a10e1933b083a9b7c025f8c52a4783a5
+        released: '2026-12-01'
+        notes: 'First release: AgyCreature, an external creature whose loop is agy (via agy acp). KT tools and sub-agents reach agy through an MCP bridge, KT plugins gate agy''s own tools through a hook, approvals use KT''s dialogs, and triggers, steering, interrupt and resume work. Thought level, mode and sandbox are model variants. Includes a settings section and an agy creatures tab. Needs agy 1.5.0 or newer and KohakuTerrarium 2.2.5 or newer.'
   - name: kt-biome
     repo: https://github.com/Kohaku-Lab/kt-biome
     description: Official creatures, graph recipes, plugins, tools, and skills with bounded explore/critic task helpers
