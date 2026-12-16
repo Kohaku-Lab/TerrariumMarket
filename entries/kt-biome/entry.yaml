@@ -7,6 +7,11 @@ license: LicenseRef-KohakuTerrarium-1.0
 homepage: https://github.com/Kohaku-Lab/kt-biome
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v4.1.1
+    commit: 86b8417894648e945636c6c7c3d99a9fbf68561d
+    released: "2026-12-16"
+    framework: ">=2.2.0,<3.0.0"
+    notes: "The general creature, and every creature that inherits from it, has the add_timer, add_schedule and delete_trigger tools again, so it can wake itself on an interval or a schedule."
   - tag: v4.1.0
     commit: b8c042369c307fba574c9256389429e6ef8106c8
     released: "2026-10-30"
