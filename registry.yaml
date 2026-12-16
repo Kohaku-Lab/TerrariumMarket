@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-07T02:32:58.114Z'
+generated: '2026-12-16T15:01:01.451Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -16,6 +16,10 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.5,<3.0.0'
     versions:
+      - tag: v0.1.2
+        commit: b33d6ed47be36f9e07c4fdcc89268ccd415e834d
+        released: '2026-12-16'
+        notes: 'Fixes agy tool calls failing on Windows when KohakuTerrarium''s Python runs from a \\?\ path (desktop app): the PreToolUse hook command now starts under cmd.exe. Each agy model gets its own thought levels (Claude models no longer offer xhigh); a level the selected model lacks fails the turn with a clear error and leaves the agy session as it was. Also bounds the wait for KT''s channel and reaps orphaned agy processes at long paths.'
       - tag: v0.1.1
         commit: 5b4c4b6cfe30dd6792eb0fd196ffbab4ae2da2da
         released: '2026-12-03'
