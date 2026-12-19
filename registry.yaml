@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-16T15:02:54.193Z'
+generated: '2026-12-19T15:50:29.760Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -239,3 +239,19 @@ packages:
         released: '2026-10-30'
         framework: '>=2.2.0,<3.0.0'
         notes: Requires KohakuTerrarium >=2.2.0. Adds pyproject.toml, CI, and a behaviour test per package module plus a manifest check; the creature and terrarium templates build against the current core (removed skill_mode key and think tool dropped).
+  - name: kt-voice-input
+    repo: https://github.com/Koishi-Star/kt-voice-input
+    description: Configurable multi-provider speech-to-text input for KohakuTerrarium with per-user ASR profiles and API keys
+    tags:
+      - plugins
+      - speech
+      - dictation
+    author: Koishi-Star
+    license: MIT
+    homepage: https://github.com/Koishi-Star/kt-voice-input
+    framework: '>=2.2.6,<3.0.0'
+    versions:
+      - tag: v0.3.0
+        released: '2026-12-19'
+        framework: '>=2.2.6,<3.0.0'
+        notes: 'Initial public release: DeepSeek, OpenAI-compatible and custom ASR profiles, per-user keys, doctor CLI and in-app settings.'
