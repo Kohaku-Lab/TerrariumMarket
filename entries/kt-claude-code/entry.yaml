@@ -6,6 +6,10 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.1
+    commit: cc3cd8f2c56f1063f3729b6dc109d718434fffd9
+    released: "2026-12-20"
+    notes: "Fixes multi-minute waits before a reply on long conversations: the CLI's own auto-compact is now off, so it no longer summarizes the history at about 400k tokens on every step (which also dropped the prompt cache). KohakuTerrarium's compaction alone manages the context."
   - tag: v0.4.0
     commit: 7980b70a1b423ead8b03c851243f6acd3bba3341
     released: "2026-11-26"
