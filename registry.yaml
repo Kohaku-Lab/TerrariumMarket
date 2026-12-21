@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-19T18:19:43.251Z'
+generated: '2026-12-21T04:14:26.274Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -83,6 +83,10 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.2
+        commit: 4d08b64ad7fa52c3dfc111fecc4d8f496bca795f
+        released: '2026-12-21'
+        notes: 'Fixes a conversation that failed on every step after an image over 5 MB entered its history ("Image base64 size exceeds API limit"): such an image is now compressed under the limit before it is sent, or replaced by a short text note when it cannot be compressed.'
       - tag: v0.4.1
         commit: cc3cd8f2c56f1063f3729b6dc109d718434fffd9
         released: '2026-12-20'
