@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-21T04:15:00.587Z'
+generated: '2026-12-22T08:54:52.754Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -61,13 +61,15 @@ packages:
         notes_url: https://github.com/Kohaku-Lab/kt-biome/releases/tag/v4.0.0
   - name: kt-biome-extended
     repo: https://github.com/SLAPaper/kt-biome-extended
-    description: Personal creatures and extensions on top of kt-biome for KohakuTerrarium
+    description: Lightweight general-purpose and delegation-oriented creatures built on kt-biome for KohakuTerrarium.
     tags:
       - creatures
     author: SLAPaper
     license: Apache-2.0
     framework: '>=2.0.0'
     versions:
+      - tag: v1.3.0
+        released: '2026-12-22'
       - tag: v1.2.0
         released: '2026-12-07'
       - tag: v1.1.0
