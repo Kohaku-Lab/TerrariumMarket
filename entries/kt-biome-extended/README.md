@@ -1,15 +1,20 @@
 # kt-biome-extended
 
-Personal [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium) package extending the official [kt-biome](https://github.com/Kohaku-Lab/kt-biome) package.
-
-This repo intentionally does **not** fork kt-biome's files: every creature here inherits from `@kt-biome/...` via `base_config`, so upstream updates are picked up by reinstalling kt-biome instead of merge conflicts.
+Lightweight general-purpose and delegation-oriented creatures built on [kt-biome](https://github.com/Kohaku-Lab/kt-biome) for [KohakuTerrarium](https://github.com/Kohaku-Lab/KohakuTerrarium).
 
 ## Contents
 
-| Creature             | Description                                                                                                         |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------- |
-| `summoner`           | Graph-oriented root creature: summons and manages other creatures via the `group_*` tools. Runs with no sub-agents. |
-| `simplified_general` | A simplified general-purpose creature. Avoid using graph tools unless absolutely necessary.                         |
+| Creature             | Description                                                                                                   |
+| -------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `simplified_general` | A lightweight variant of kt-biome's `general` creature with reduced context overhead.                         |
+| `summoner`           | A variant of `simplified_general` that uses `group_*` tools to delegate tasks and coordinate other creatures. |
+
+## Design
+
+Both creatures use `base_config` to inherit upstream changes without copying kt-biome's files.
+
+- `simplified_general` inherits from `@kt-biome/creatures/general`. It uses `standard` tool documentation, keeps only the `context_files` plugin, and limits the skill index to 16 KiB.
+- `summoner` inherits from `@kt-biome-extended/creatures/simplified_general`. Its system prompt encourages delegation when it would improve efficiency or quality.
 
 ## Install
 
@@ -26,5 +31,6 @@ kt install ./kt-biome-extended -e
 ## Run
 
 ```bash
+kt run @kt-biome-extended/creatures/simplified_general
 kt run @kt-biome-extended/creatures/summoner
 ```
