@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-21T04:15:00.587Z'
+generated: '2026-12-23T19:39:23.241Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -83,6 +83,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.3
+        commit: 45712899f9423da52b84fddbd53195dc904db647
+        released: '2026-12-24'
+        framework: '>=2.2.0,<4.0.0'
+        notes: 'Parallel tool calls no longer run twice: the model gets the result of every one (thanks to 172908710). A call to an unknown tool no longer blocks the conversation (idea and analysis: 172908710). No more ''No response requested.'' after parallel calls. Runs on KohakuTerrarium 2.2 and on 3.0.'
       - tag: v0.4.2
         commit: 4d08b64ad7fa52c3dfc111fecc4d8f496bca795f
         released: '2026-12-21'
