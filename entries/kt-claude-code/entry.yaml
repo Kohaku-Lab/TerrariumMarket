@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.4
+    commit: 2ca310b491f1d5fc9f01a9bfdbf2655948ee862b
+    released: "2026-12-24"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "A message with a picture goes to the running Claude Code process; before, every picture started a new one. A conversation keeps one session file, session files of KohakuTerrarium stay smaller, and the prompt cache still applies after KohakuTerrarium was closed and opened again. Runs on KohakuTerrarium 2.2 and on 3.0."
   - tag: v0.4.3
     commit: 45712899f9423da52b84fddbd53195dc904db647
     released: "2026-12-24"
