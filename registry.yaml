@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-24T11:52:27.648Z'
+generated: '2026-12-24T13:01:18.981Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -85,6 +85,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.5
+        commit: d76bca1bf7d1358168e61c7b5a9f7edb8b6e48a6
+        released: '2026-12-24'
+        framework: '>=2.2.0,<4.0.0'
+        notes: Opus 5.6 and Sonnet 5.6 are among the ready models. Runs on KohakuTerrarium 2.2 and on 3.0.
       - tag: v0.4.4
         commit: 2ca310b491f1d5fc9f01a9bfdbf2655948ee862b
         released: '2026-12-24'
