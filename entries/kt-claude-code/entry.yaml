@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.7
+    commit: 7a82a73e32be2e896d344a0706a71df2bbd90773
+    released: "2026-12-25"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "An answer whose connection broke in the middle is finished instead of counting as whole. Leaving during an answer no longer takes five seconds. KohakuTerrarium 3.0 shows the wait when there is no network. The creature no longer takes the package's own folder for its working folder."
   - tag: v0.4.6
     commit: 0245efa1688254de85617ba6e4cfbf61040ea4ca
     released: "2026-12-24"
