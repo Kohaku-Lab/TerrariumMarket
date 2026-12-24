@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.9
+    commit: 43555bc62d146d4a17017b2d46f234a5b2731256
+    released: "2026-12-25"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "On KohakuTerrarium 3.0 a changed system prompt takes effect at once instead of being told in a message. Nothing changes on 2.x."
   - tag: v0.4.8
     commit: aeccc1a14184a0f9ff90a4c6c29081e57ed373e1
     released: "2026-12-25"
