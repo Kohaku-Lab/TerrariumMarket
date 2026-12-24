@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.8
+    commit: aeccc1a14184a0f9ff90a4c6c29081e57ed373e1
+    released: "2026-12-25"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "An error says what is wrong and what helps: sign in with `claude auth login`, update Claude Code, pay, or take another model. A used-up limit of the plan is no longer mistaken for a busy server. `kt doctor` tells a Claude Code that is too old from one that is not signed in."
   - tag: v0.4.7
     commit: 7a82a73e32be2e896d344a0706a71df2bbd90773
     released: "2026-12-25"
