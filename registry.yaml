@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-24T13:01:36.186Z'
+generated: '2026-12-24T15:29:47.378Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -85,6 +85,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.6
+        commit: 0245efa1688254de85617ba6e4cfbf61040ea4ca
+        released: '2026-12-24'
+        framework: '>=2.2.0,<4.0.0'
+        notes: 'The model follows a system prompt that changes during a conversation: a creature that joined a team or a plugin that was switched on now reaches it. What changed is told once with the next message, so the prompt cache stays. Runs on KohakuTerrarium 2.2 and on 3.0.'
       - tag: v0.4.5
         commit: d76bca1bf7d1358168e61c7b5a9f7edb8b6e48a6
         released: '2026-12-24'
