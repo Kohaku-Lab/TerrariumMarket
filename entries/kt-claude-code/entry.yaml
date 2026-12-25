@@ -6,6 +6,11 @@ author: KohakuBlueleaf
 license: Apache-2.0
 framework: ">=2.2.0,<3.0.0"
 versions:
+  - tag: v0.4.10
+    commit: 0364efd782a6c885c244eb5bfdd4ce11e0839504
+    released: "2026-12-25"
+    framework: ">=2.2.0,<4.0.0"
+    notes: "While Claude writes a long tool call, KohakuTerrarium shows which tool it is and how far it is, on 3.0 also the file and the line. Before, nothing moved until the call was complete."
   - tag: v0.4.9
     commit: 43555bc62d146d4a17017b2d46f234a5b2731256
     released: "2026-12-25"
