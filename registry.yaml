@@ -1,5 +1,5 @@
 schema_version: 1
-generated: '2026-12-25T01:22:49.977Z'
+generated: '2026-12-25T05:15:03.930Z'
 source: https://raw.githubusercontent.com/Kohaku-Lab/TerrariumMarket/main/registry.yaml
 maintainers:
   - github: Kohaku-Blueleaf
@@ -85,6 +85,11 @@ packages:
     license: Apache-2.0
     framework: '>=2.2.0,<3.0.0'
     versions:
+      - tag: v0.4.11
+        commit: ff7e25cf0a744e0821af0fe95a56386477268498
+        released: '2026-12-25'
+        framework: '>=2.2.0,<4.0.0'
+        notes: KohakuTerrarium 3.0 learns how long Claude Code's cache lasts, so that a long conversation can be compacted while it is idle, shortly before the cache runs out (Settings, Models). Nothing changes on 2.x.
       - tag: v0.4.10
         commit: 0364efd782a6c885c244eb5bfdd4ce11e0839504
         released: '2026-12-25'
