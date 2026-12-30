@@ -1,0 +1,11 @@
+name: kt-research
+repo: https://github.com/arexychen/kt-research
+description: Sources and decisions of a research project in plain files, for KohakuTerrarium. Checks that every quote stands in its original, and keeps a timeline in which later decisions end older ones.
+tags: [creatures, tools, skills, research, citations]
+author: arexychen
+license: Apache-2.0
+framework: ">=3.0.0,<4.0.0"
+versions:
+  - tag: v0.6.0
+    released: "2026-12-30"
+    notes: "First listing. The creature librarian, tools that confirm papers with Crossref, DataCite and arXiv and check quotes and claims, and a timeline of decisions. The page of the library is in Traditional Chinese."
