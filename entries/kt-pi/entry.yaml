@@ -6,6 +6,10 @@ author: "1756141021"
 license: Apache-2.0
 framework: ">=3.0.0,<4.0.0"
 versions:
+  - tag: v0.1.3
+    commit: b12822f835a2ac10550ec9168c30e9b5f0d52d23
+    released: "2027-01-02"
+    notes: "Add /compact with optional instructions to the Pi template. Restore the session before checking its history, avoid interrupting active turns, and show KT's working indicator until the command reports the result."
   - tag: v0.1.2
     commit: 0d15eac4304d9113da4cd6fc0d56a7d3c2bcdb7d
     released: "2027-01-02"
